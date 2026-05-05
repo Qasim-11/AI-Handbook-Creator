@@ -1,0 +1,6 @@
+.venv
+.env
+package-lock.json
+package.json
+node_modules
+reference-design.pdf
